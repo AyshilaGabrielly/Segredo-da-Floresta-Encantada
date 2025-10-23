@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Segredo da Floresta Encantada 🌳</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <button id="sound-toggle" onclick="toggleSom()">🔊 Música: Ligada</button>
+    <button id="inventory-button" onclick="toggleInventario()">🎒 Inventário</button>
+
+    <div id="hud">
+      <div id="progress-bar">
+        <div id="progress"></div>
+      </div>
+      <div id="energy-container">
+        💖 Energia: <span id="energy">100</span>%
+      </div>
+    </div>
+
+    <div id="difficulty-select">
+      <h3>🌲 Escolha sua dificuldade</h3>
+      <button onclick="iniciarJogo('facil')">😌 Fácil</button>
+      <button onclick="iniciarJogo('medio')">⚔️ Médio</button>
+      <button onclick="iniciarJogo('dificil')">🔥 Difícil</button>
+    </div>
+
+    <div id="inventory" class="hidden">
+      <h3>🎒 Itens Coletados</h3>
+      <ul id="inventory-list">
+        <li>Nenhum item coletado ainda.</li>
+      </ul>
+    </div>
+
+    <img id="scene-image" class="hidden" src="" alt="Cenário da aventura" />
+    <div id="story-text" class="hidden"></div>
+    <div id="options" class="hidden"></div>
+  </div>
+
+  <!-- Sons -->
+  <audio id="musica-fundo" loop autoplay>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_86e35d8e38.mp3?filename=enchanted-forest-ambient-10821.mp3" type="audio/mp3">
+  </audio>
+  <audio id="som-click">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_aa98a9f16c.mp3?filename=button-click-140881.mp3" type="audio/mp3">
+  </audio>
+  <audio id="som-final">
+    <source src="https://cdn.pixabay.com/download/audio/2021/09/20/audio_41a1f9f93e.mp3?filename=success-1-6297.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
